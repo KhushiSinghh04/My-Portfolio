@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Khushi's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="index.html">Home</a></a></li>
+                    <li><a href="#services">Services</a></a></li>
+                    <li><a href="#projects">Projects</a></a></li>
+                    <li><a href="#contact">Contact</a></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi, My name is <span class="color">Khushi</span>
+                <div>and I am Passionate about</div>
+            
+                <span id="element"></span>
+
+                <div class="buttons">
+                    <button class="btn" id="resumebtn">Download Resume</button>
+                    <button class="btn" id="githubtn">Visit Github</button>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="coder.png" alt="">
+            </div>
+
+
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">What I have learned so far</span>
+            <h1>Hands-on Projects:</h1>
+
+            <div class="box">
+                <img src="iot.png" alt="">
+
+                <div class="overlay">
+                    <h2>Smart Helmet for Underground Workers</h2>
+                    <h4>IoT Project | 2024</h4>
+                    <p>This project focuses on ensuring the safety of underground workers by continuously monitoring
+                        hazardous gases, temperature, humidity, and potential accidents. Equipped with multiple
+                        sensors and a buzzer alert system, the smart helmet provides real-time warnings to 
+                        reduce risks in mining and industrial environments.It demonstrates how IoT and embedded 
+                        systems can be applied to protect human life in high-risk conditions.</p>
+                        <a href="https://github.com/KhushiSinghh04/Smart-Helmet-for-Underground-Workers">💻 View Code</a>
+            </div>
+            <div class="box2">
+                <img src="iot2.png" alt="">
+
+                <div class="overlay2">
+                    <h2>Smart Glasses for Visually Impaired Individuals</h2>
+                    <h4>IoT Project-2 | 2025</h4>
+                    <p>This project is designed to enhance mobility and independence for visually impaired 
+                       individuals by using ultrasonic sensors to detect obstacles within a 180° field of vision.
+                       With vibration feedback and audio alerts, the glasses provide clear directional awareness, 
+                       helping users navigate safely. It highlights the potential of IoT and sensor-based systems 
+                       in creating affordable and impactful assistive technology.</p>
+                       <a href="https://github.com/KhushiSinghh04/Smart-Glasses-for-Visually-Impaired-Individuals">💻 View Code</a>
+                </div>
+            </div> 
+            <div class="box3">
+                <img src="image.png" alt="">
+                <div class="overlay3">
+                <h2>Web Development Mini Projects</h2>
+                <ul>Personal Projects | 2025</ul>
+                <li>Tic Tac Toe Game – Interactive 2-player game built with HTML, CSS, and JavaScript.</li>
+                <a href="https://khushisinghh04.github.io/Tic-Tac-Toe-Game/" >🔗 Live Demo</a>
+                <a href="https://github.com/KhushiSinghh04/Tic-Tac-Toe-Game">💻 View Code</a>
+                <li>Calculator – Functional calculator with error handling and clean UI.</li>
+                <a href="https://khushisinghh04.github.io/Calculator/" >🔗 Live Demo</a> 
+                <a href="https://github.com/KhushiSinghh04/Calculator">💻 View Code</a>
+                <li>Rock Paper Scissors Game – Animated browser-based game using JavaScript logic.</li>
+                <a href="https://khushisinghh04.github.io/Rock-Paper-Scissors-Game/" >🔗 Live Demo</a>
+                <a href="https://github.com/KhushiSinghh04/Rock-Paper-Scissors-Game">💻 View Code</a>
+                <li>Quiz App – Quiz platform with multiple-choice questions and real-time score tracking.</li>
+                <a href="https://khushisinghh04.github.io/quiz-app/" >🔗 Live Demo</a> 
+                <a href="https://github.com/KhushiSinghh04/quiz-app">💻 View Code</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Khushi's Developer Portfolio</h3>
+            </div>
+            <div class="footer-third">
+                <h3>Contact</h3>
+                <ul>
+                    <li>Email: <a href="mailto:yourmail@gmail.com">khushisinghr490@gmail.com</a></li>
+                    <li>Phone: +91 8668931611</li>
+                </ul>
+            </div>
+             <div class="footer-fourth">
+                <h3>Find me on</h3>
+                <ul>
+                    <li><a href="https://github.com/KhushiSinghh04" target="_blank">Github</a></li>
+                    <li><a href="www.linkedin.com/in/khushi-singh-b883b137b" target="_blank">Linkedin</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Setup and start animation! -->
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Programming and Scripting.', 'Front-end Development', 'Electronics and Circuit Design','IOT Development'],
+            typeSpeed: 45,
+        });
+    </script>
+</body>
+
+</html>
