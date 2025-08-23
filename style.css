@@ -126,7 +126,7 @@ main hr{
 .overlay {
    
     position: absolute;
-    bottom: -450px;
+    bottom: -490px;
     left: 70%;
     transform: translateX(-61%);
     width: 48%;
@@ -168,7 +168,7 @@ main hr{
 .overlay2 {
    
     position: absolute;
-    bottom: -970px;
+    bottom: -990px;
     left: 70%;
     transform: translateX(-61%);
     width: 48%;
@@ -285,4 +285,5 @@ footer{
 .footer-fourth ul li a{
     color: purple;
 } 
+
 
